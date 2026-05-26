@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FB"
+    tools:context=".MainActivity">
+
+    <!-- Top Banner Image -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:src="@drawable/translator_bg"
+        android:scaleType="centerCrop" />
+
+    <!-- Main Card -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="-30dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="12dp">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <!-- English Label -->
+                <TextView
+                    android:id="@+id/endlishlabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="English"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#222222"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Input Box -->
+                <EditText
+                    android:id="@+id/inputEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:background="@drawable/rounded_edttext"
+                    android:gravity="top|start"
+                    android:hint="Enter text in English..."
+                    android:padding="16dp"
+                    android:textSize="18sp"
+                    android:inputType="textMultiLine"
+                    android:scrollbars="vertical"
+                    android:layout_marginBottom="20dp" />
+
+                <!-- Translate Button -->
+                <Button
+                    android:id="@+id/translatebtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:text="Translate to Hindi"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white"
+                    android:backgroundTint="#2962FF"
+                    android:layout_marginBottom="24dp" />
+
+                <!-- Hindi Label -->
+                <TextView
+                    android:id="@+id/hindilabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hindi"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#222222"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Output Text -->
+                <TextView
+                    android:id="@+id/outputText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/rounded_edttext"
+                    android:padding="16dp"
+                    android:text="Translation will appear here..."
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#2962FF"
+                    android:minHeight="150dp" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
