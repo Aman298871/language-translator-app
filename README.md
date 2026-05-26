@@ -35,4 +35,4 @@ A modern Android application built using Kotlin that allows users to translate t
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/language-translator-app.git
+git clone https://github.com/Aman298871/language-translator-app.git
